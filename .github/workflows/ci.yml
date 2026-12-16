@@ -9,7 +9,7 @@ on:
 jobs:
   spm:
     name: Swift Package Manager build
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - uses: actions/checkout@v7
       - name: Build package for iOS
@@ -21,7 +21,7 @@ jobs:
 
   example:
     name: Example app build
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - uses: actions/checkout@v7
       - name: Build example workspace
@@ -34,7 +34,7 @@ jobs:
 
   pod-lint:
     name: CocoaPods spec lint
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - uses: actions/checkout@v7
       - name: Lint podspec
@@ -42,7 +42,7 @@ jobs:
 
   test:
     name: Unit tests
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - uses: actions/checkout@v7
       - name: Pick an available iPhone simulator
